@@ -31,8 +31,12 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="1623" height="969" alt="image" src="https://github.com/user-attachments/assets/1f1cd336-f356-497e-a4d8-c79a5f6cb56c" />
+
 
 ### Output:
+<img width="1920" height="1147" alt="image" src="https://github.com/user-attachments/assets/46a566cf-9a96-4e2a-8366-4aa0dfd742d0" />
+
 
 
 ### Name:
